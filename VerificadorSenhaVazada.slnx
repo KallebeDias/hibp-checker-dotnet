@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Cli/">
+    <Project Path="Cli/VerificadorSenhaVazada.csproj" />
+  </Folder>
+  <Project Path="Core/Core.csproj" />
+  <Project Path="Gui/Gui.csproj" />
+</Solution>

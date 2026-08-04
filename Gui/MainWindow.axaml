@@ -1,0 +1,66 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Gui.MainWindow"
+        Title="Verificador de Senha Vazada"
+        Width="460" Height="320"
+        CanResize="False"
+        Background="#1A1D21">
+
+    <Window.Styles>
+        <Style Selector="TextBlock">
+            <Setter Property="Foreground" Value="#D8DCE0"/>
+            <Setter Property="FontFamily" Value="Consolas,monospace"/>
+        </Style>
+        <Style Selector="TextBox">
+            <Setter Property="Background" Value="#0F1113"/>
+            <Setter Property="Foreground" Value="#E8B84B"/>
+            <Setter Property="BorderBrush" Value="#3A4048"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="3"/>
+            <Setter Property="Padding" Value="8,6"/>
+            <Setter Property="FontFamily" Value="Consolas,monospace"/>
+        </Style>
+        <Style Selector="Button">
+            <Setter Property="Background" Value="#3E6C8C"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Padding" Value="24,8"/>
+            <Setter Property="CornerRadius" Value="3"/>
+            <Setter Property="FontFamily" Value="Consolas,monospace"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+        </Style>
+        <Style Selector="Button:pointerover /template/ ContentPresenter">
+            <Setter Property="Background" Value="#4A80A6"/>
+        </Style>
+    </Window.Styles>
+
+    <StackPanel Margin="24" Spacing="14">
+
+        <TextBlock Text="🛡 VERIFICADOR DE SENHA VAZADA"
+                   FontSize="17" FontWeight="Bold"
+                   Foreground="#E8B84B"
+                   HorizontalAlignment="Center"/>
+
+        <TextBlock Text="Consulta via API pública Have I Been Pwned (k-Anonymity)"
+                   FontSize="11"
+                   Foreground="#7A828C"
+                   HorizontalAlignment="Center"/>
+
+        <TextBlock Text="Senha:" FontSize="13" Margin="0,10,0,0"/>
+        <TextBox Name="CaixaSenha" PasswordChar="•"/>
+
+        <Button Name="BotaoVerificar"
+                Content="VERIFICAR"
+                HorizontalAlignment="Center"
+                Click="BotaoVerificar_Click"/>
+
+        <Border Background="#0F1113" CornerRadius="3" Padding="12" Margin="0,8,0,0">
+            <TextBlock Name="TextoResultado"
+                       TextWrapping="Wrap"
+                       FontSize="12"
+                       Text="Aguardando verificação..."
+                       Foreground="#7A828C"/>
+        </Border>
+
+    </StackPanel>
+
+</Window>
